@@ -32,15 +32,3 @@
     line-height: 44px;
 }
 }
-/* Делаем правую колонку вертикальным flex-контейнером */
-.p-profiles-show .profile-content .cc-2 .c-right {
-  display: flex !important;
-  flex-direction: column !important;
-}
-
-/* Блок, внутри которого лежит .cc-favourites, уходит в самый низ правой колонки */
-.p-profiles-show .profile-content .cc-2 .c-right > .block:has(.cc-favourites) {
-  order: 99 !important;
-  width: 100% !important;
-  max-width: 100% !important;
-}
